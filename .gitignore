@@ -1,0 +1,15 @@
+# generated
+reports/
+output/
+build/
+# Python
+.venv/
+__pycache__/
+# KiCad
+*-backups/
+fp-info-cache
+*.kicad_prl
+*.lck
+# datasheets are large; keep docs/datasheets/index.csv
+docs/datasheets/*.pdf
+docs/datasheets/*.txt

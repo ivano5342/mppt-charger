@@ -1,0 +1,3 @@
+[submodule "scripts"]
+	path = scripts
+	url = https://github.com/ivano5342/kicad-jlc-toolchain.git
